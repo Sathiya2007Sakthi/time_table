@@ -23,6 +23,7 @@ Add your timetable using `<td>` tag.
 Execute the program using runserver command.
 
 # PROGRAM
+
 <!DOCTYPE html>
 <html>
 <head>
@@ -50,6 +51,7 @@ Execute the program using runserver command.
 </table>
 </body>
 </html>
+
 # OUTPUT
 
 <img width="1079" height="811" alt="sat" src="https://github.com/user-attachments/assets/1312ab8b-8126-4373-8f1a-c2a75eb902c4" />
